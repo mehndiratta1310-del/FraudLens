@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+:root {
+  font-family: 'Outfit', sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: 'Outfit', sans-serif;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+.app {
+  font-family: 'Outfit', sans-serif;
+  --bg: #F7F5FF;
+  --surface: #FFFFFF;
+  --text: #25213A;
+  --muted: #89849E;
+  --border: #ECE8F5;
+  --primary: #5936C9;
+  --primary-light: #7955E8;
+  --secondary: #7DD3FC;
+  --soft: #F0EBFF;
+  --shadow: 0 8px 30px rgba(89, 54, 201, 0.06);
+  min-height: 100vh;
+  display: flex;
+  color: var(--text);
+  background: var(--bg);
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+.app[data-theme="dark"] {
+  --bg: #171326;
+  --surface: #241E35;
+  --text: #F5F3FF;
+  --muted: #AAA1C2;
+  --border: #39304E;
+  --primary: #A78BFA;
+  --primary-light: #B9A3FF;
+  --secondary: #7DD3FC;
+  --soft: #35294E;
+  --shadow: 0 8px 30px rgba(0, 0, 0, 0.16);
+}
