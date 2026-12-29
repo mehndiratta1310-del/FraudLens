@@ -3,3 +3,8 @@ uvicorn
 pandas
 python-multipart
 sqlalchemy
+numpy
+joblib
+scikit-learn
+xgboost
+shap
